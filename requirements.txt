@@ -1,0 +1,15 @@
+
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+xgboost
+shap
+flask
+sqlalchemy
+jupyter
+ipykernel
+scipy
+tqdm
+openpyxl

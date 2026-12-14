@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AML Intelligence | Banking Analytics</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<div class="app-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="brand">
+            <div class="brand-logo">A</div>
+            <div>
+                <h2>AML<span> Intelligence</span></h2>
+                <small>FINANCIAL RISK PLATFORM</small>
+            </div>
+        </div>
+
+        <div class="nav-label">WORKSPACE</div>
+
+        <nav class="navigation">
+
+            <a href="#overview" class="nav-item active">
+                <span>◈</span> Overview
+            </a>
+
+            <a href="#monitoring" class="nav-item">
+                <span>⌕</span> Transaction Monitoring
+            </a>
+
+            <a href="#risk" class="nav-item">
+                <span>◉</span> Risk Intelligence
+            </a>
+
+            <a href="#analytics" class="nav-item">
+                <span>▥</span> Financial Analytics
+            </a>
+
+            <a href="#investigation" class="nav-item">
+                <span>◎</span> Investigations
+            </a>
+
+            <div class="nav-label secondary-label">
+                INTELLIGENCE
+            </div>
+
+            <a href="#models" class="nav-item">
+                <span>✧</span> ML Predictions
+            </a>
+
+            <a href="#reports" class="nav-item">
+                <span>▤</span> Reports
+            </a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+
+            <div class="system-card">
+                <div class="system-indicator"></div>
+                <div>
+                    <strong>System Operational</strong>
+                    <small>Development environment</small>
+                </div>
+            </div>
+
+            <div class="profile">
+                <div class="avatar">M</div>
+                <div>
+                    <strong>AML Analyst</strong>
+                    <small>Research Workspace</small>
+                </div>
+            </div>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+
+            <div class="breadcrumb">
+                Workspace <span>/</span> Overview
+            </div>
+
+            <div class="topbar-right">
+                <div class="environment">
+                    <span class="live-dot"></span>
+                    LOCAL DEVELOPMENT
+                </div>
+                <div class="notification">♧</div>
+            </div>
+
+        </header>
+
+
+        <!-- DASHBOARD -->
+        <div class="dashboard" id="overview">
+
+            <section class="welcome">
+
+                <div>
+                    <div class="eyebrow">
+                        <span class="eyebrow-line"></span>
+                        FINANCIAL CRIME INTELLIGENCE
+                    </div>
+
+                    <h1>
+                        See beyond<br>
+                        <span>the transaction.</span>
+                    </h1>
+
+                    <p>
+                        An intelligent analytical workspace for
+                        transaction monitoring, suspicious activity
+                        detection and financial risk intelligence.
+                    </p>
+
+                    <div class="welcome-tags">
+                        <span>PYTHON</span>
+                        <span>MACHINE LEARNING</span>
+                        <span>FINANCIAL ANALYTICS</span>
+                    </div>
+                </div>
+
+                <div class="visual-card">
+
+                    <div class="visual-orbit orbit-one"></div>
+                    <div class="visual-orbit orbit-two"></div>
+
+                    <div class="visual-center">
+                        <div class="visual-core">A</div>
+                    </div>
+
+                    <div class="floating-node node-one"></div>
+                    <div class="floating-node node-two"></div>
+                    <div class="floating-node node-three"></div>
+                    <div class="floating-node node-four"></div>
+
+                    <div class="visual-caption">
+                        <span class="live-dot"></span>
+                        FINANCIAL NETWORK INTELLIGENCE
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- DATA STATUS -->
+            <section class="dataset-banner">
+
+                <div class="dataset-icon">↗</div>
+
+                <div class="dataset-info">
+                    <strong>Analytics workspace awaiting dataset</strong>
+                    <p>
+                        Connect the IBM AML transaction dataset
+                        to activate transaction intelligence.
+                    </p>
+                </div>
+
+                <span class="dataset-badge">DATA NOT CONNECTED</span>
+
+            </section>
+
+
+            <!-- METRICS -->
+            <section class="metrics-grid">
+
+                <div class="metric-card">
+                    <div class="metric-top">
+                        <span>TRANSACTIONS MONITORED</span>
+                        <span class="metric-icon">▤</span>
+                    </div>
+                    <h2>—</h2>
+                    <p>Awaiting dataset connection</p>
+                </div>
+
+                <div class="metric-card">
+                    <div class="metric-top">
+                        <span>SUSPICIOUS ACTIVITY</span>
+                        <span class="metric-icon red">◎</span>
+                    </div>
+                    <h2>—</h2>
+                    <p>Pending transaction analysis</p>
+                </div>
+
+                <div class="metric-card">
+                    <div class="metric-top">
+                        <span>HIGH-RISK ACCOUNTS</span>
+                        <span class="metric-icon orange">◈</span>
+                    </div>
+                    <h2>—</h2>
+                    <p>Pending risk assessment</p>
+                </div>
+
+                <div class="metric-card">
+                    <div class="metric-top">
+                        <span>MODEL PERFORMANCE</span>
+                        <span class="metric-icon purple">✧</span>
+                    </div>
+                    <h2>—</h2>
+                    <p>Model training not started</p>
+                </div>
+
+            </section>
+
+
+            <!-- ANALYTICS MODULES -->
+            <section class="modules-section" id="analytics">
+
+                <div class="section-header">
+                    <div>
+                        <div class="section-overline">PLATFORM CAPABILITIES</div>
+                        <h2>Intelligence modules</h2>
+                        <p>Explore the analytical capabilities of the platform.</p>
+                    </div>
+
+                    <span class="module-count">06 MODULES</span>
+                </div>
+
+
+                <div class="modules-grid">
+
+                    <div class="module-card" id="monitoring">
+                        <div class="module-heading">
+                            <span class="module-symbol teal">01</span>
+                            <span class="arrow">↗</span>
+                        </div>
+                        <h3>Transaction Monitoring</h3>
+                        <p>Analyze financial activity and identify unusual transaction patterns.</p>
+                        <div class="module-footer">
+                            <span class="module-dot"></span>
+                            Awaiting implementation
+                        </div>
+                    </div>
+
+
+                    <div class="module-card" id="risk">
+                        <div class="module-heading">
+                            <span class="module-symbol blue">02</span>
+                            <span class="arrow">↗</span>
+                        </div>
+                        <h3>Customer Risk Intelligence</h3>
+                        <p>Build account-level risk profiles using financial behaviour.</p>
+                        <div class="module-footer">
+                            <span class="module-dot"></span>
+                            Awaiting implementation
+                        </div>
+                    </div>
+
+
+                    <div class="module-card" id="models">
+                        <div class="module-heading">
+                            <span class="module-symbol purple">03</span>
+                            <span class="arrow">↗</span>
+                        </div>
+                        <h3>Machine Learning</h3>
+                        <p>Identify potentially suspicious transactions using predictive models.</p>
+                        <div class="module-footer">
+                            <span class="module-dot"></span>
+                            Awaiting implementation
+                        </div>
+                    </div>
+
+
+                    <div class="module-card" id="investigation">
+                        <div class="module-heading">
+                            <span class="module-symbol orange">04</span>
+                            <span class="arrow">↗</span>
+                        </div>
+                        <h3>Investigation Centre</h3>
+                        <p>Examine flagged transactions and review model-generated alerts.</p>
+                        <div class="module-footer">
+                            <span class="module-dot"></span>
+                            Awaiting implementation
+                        </div>
+                    </div>
+
+
+                    <div class="module-card">
+                        <div class="module-heading">
+                            <span class="module-symbol pink">05</span>
+                            <span class="arrow">↗</span>
+                        </div>
+                        <h3>Explainable AI</h3>
+                        <p>Understand the features and patterns behind model predictions.</p>
+                        <div class="module-footer">
+                            <span class="module-dot"></span>
+                            Awaiting implementation
+                        </div>
+                    </div>
+
+
+                    <div class="module-card" id="reports">
+                        <div class="module-heading">
+                            <span class="module-symbol green">06</span>
+                            <span class="arrow">↗</span>
+                        </div>
+                        <h3>Analytics & Reporting</h3>
+                        <p>Transform financial data into meaningful business intelligence.</p>
+                        <div class="module-footer">
+                            <span class="module-dot"></span>
+                            Awaiting implementation
+                        </div>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <footer class="footer">
+                <span>AML INTELLIGENCE PLATFORM</span>
+                <span>Built with Python · Flask · Machine Learning</span>
+            </footer>
+
+        </div>
+
+    </main>
+
+</div>
+
+</body>
+</html>
